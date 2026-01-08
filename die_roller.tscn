@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://b17kkgag1u6uk"]
+
+[ext_resource type="Script" uid="uid://egsluvoa0mt" path="res://die_roller.gd" id="1_nvq0q"]
+[ext_resource type="PackedScene" uid="uid://dgb4wncfmi20y" path="res://TrueRandom.tscn" id="2_ty3ru"]
+
+[node name="Node" type="Node"]
+script = ExtResource("1_nvq0q")
+
+[node name="TrueRandom" parent="." instance=ExtResource("2_ty3ru")]

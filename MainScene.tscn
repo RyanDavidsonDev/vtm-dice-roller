@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3 uid="uid://btsgqn76wov3b"]
+
+[ext_resource type="PackedScene" uid="uid://dgb4wncfmi20y" path="res://TrueRandom.tscn" id="1_3mqji"]
+[ext_resource type="Script" uid="uid://dnq0dd2hkvphv" path="res://addons/awaitable_http_request/awaitable_http_request.gd" id="2_x4av3"]
+[ext_resource type="PackedScene" uid="uid://b17kkgag1u6uk" path="res://die_roller.tscn" id="3_rpqi1"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Node" parent="." instance=ExtResource("1_3mqji")]
+
+[node name="AwaitableHTTPRequest" type="HTTPRequest" parent="."]
+script = ExtResource("2_x4av3")
+metadata/_custom_type_script = "uid://dnq0dd2hkvphv"
+
+[node name="Node2" parent="." instance=ExtResource("3_rpqi1")]
+TotalDice = 6
+HungerLevel = 3
