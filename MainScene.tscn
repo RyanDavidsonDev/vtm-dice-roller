@@ -12,6 +12,6 @@
 script = ExtResource("2_x4av3")
 metadata/_custom_type_script = "uid://dnq0dd2hkvphv"
 
-[node name="Node2" parent="." instance=ExtResource("3_rpqi1")]
+[node name="DieRoller" parent="." instance=ExtResource("3_rpqi1")]
 TotalDice = 6
-HungerLevel = 3
+HungerLevel = 6
